@@ -2,7 +2,7 @@
 <html lang="no">
 <head>
 <meta charset="utf-8">
-<!-- Fast startside for Homey-dashbordet. Index v2.2
+<!-- Fast startside for Homey-dashbordet. Index v2.3 (reserve byttet til v6.3, des. 2026)
      Finner SELV nyeste homey-dashbord-vX.Y.html i repoet (via GitHub sitt åpne API)
      og viser den inne i denne siden. Ved ny versjon: last bare opp den nye dashbord-fila.
      RESERVE brukes hvis GitHub ikke svarer. -->
@@ -25,7 +25,7 @@
 <body>
 <iframe id="app" title="Anlegg"></iframe>
 <script>
-  const RESERVE = 'homey-dashbord-v4.2.html';            // brukes bare hvis GitHub ikke svarer
+  const RESERVE = 'homey-dashbord-v6.3.html';            // brukes bare hvis GitHub ikke svarer
   const MONSTER = /^homey-dashbord-v(\d+)\.(\d+)\.html$/;
 
   async function finnNyeste(){
